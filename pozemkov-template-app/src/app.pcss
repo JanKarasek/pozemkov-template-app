@@ -1,0 +1,66 @@
+/* Write your global styles here, in PostCSS syntax */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.scroll-div-global {
+    scrollbar-width: thin;
+    scrollbar-color: #43a047 #e1efea;
+}
+
+@font-face {
+    font-family: "Sora";
+    src: url("../fonts/Sora-VariableFont_wght.ttf");
+}
+
+.headline-large {
+    @apply font-sora font-bold text-4xl text-slate-700;
+}
+
+.headline-medium {
+    @apply font-sora font-bold text-3xl text-slate-700;
+}
+
+.headline-small {
+    @apply font-sora font-bold text-2xl text-slate-400;
+}
+
+.title-large {
+    @apply font-sora font-normal text-xl text-slate-700;
+}
+
+.title-medium {
+    @apply font-sora font-normal text-lg text-slate-700;
+}
+
+.title-small {
+    @apply font-sora font-normal text-base text-slate-700;
+}
+
+.title-small-thin {
+    @apply font-sora font-light text-base text-slate-700;
+}
+
+.body-large {
+    @apply font-poppins font-normal text-lg text-slate-700;
+}
+
+.body-medium {
+    @apply font-poppins font-normal text-base text-slate-600;
+}
+
+.body-small {
+    @apply font-poppins font-normal text-sm text-slate-400;
+}
+
+.body-small-thin {
+    @apply font-poppins font-light text-sm text-slate-400;
+}
+
+.label-large {
+    @apply font-poppins font-normal text-sm text-slate-600;
+}
+
+.label-small {
+    @apply font-poppins font-normal text-xs text-slate-700;
+}
